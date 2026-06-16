@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ControlStock.BD/ControlStock.BD.csproj" />
+  <Project Path="ControlStock.Repositorio/ControlStock.Repositorio.csproj" />
+  <Project Path="ControlStock.Servicio/ControlStock.Servicio.csproj" />
+  <Project Path="ControlStock.Shared/ControlStock.Shared.csproj" />
+  <Project Path="ControlStock/ControlStock.Client/ControlStock.Client.csproj" />
+  <Project Path="ControlStock/ControlStock/ControlStock.Server.csproj" />
+</Solution>
